@@ -47,6 +47,7 @@ enum MediaControllerType: String, CaseIterable, Identifiable, Defaults.Serializa
     case appleMusic = "Apple Music"
     case spotify = "Spotify"
     case youtubeMusic = "YouTube Music"
+    case neteaseMusic = "NetEase Cloud Music (网易云音乐)"
     
     var id: String { self.rawValue }
 }

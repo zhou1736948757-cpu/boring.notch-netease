@@ -6,6 +6,12 @@
   <br>
 </h1>
 
+> [!IMPORTANT]
+> This repository contains an **unofficial NetEase Cloud Music edition** of Boring Notch.
+> It adds song information, artwork, play/pause, previous-track, and next-track support for
+> the macOS NetEase Cloud Music app. It is not an official release from The Bored Team.
+> See [NetEase edition notes](NETEASE_EDITION.md) before installing.
+
 
 <p align="center">
   <a title="Crowdin" target="_blank" href="https://crowdin.com/project/boring-notch"><img src="https://badges.crowdin.net/boring-notch/localized.svg"></a>
@@ -49,9 +55,12 @@ Say hello to **Boring Notch**, the coolest way to make your MacBook’s notch th
 
 ### Option 1: Download and Install Manually
 
-<a href="https://github.com/TheBoredTeam/boring.notch/releases/latest/download/boringNotch.dmg" target="_self"><img width="200" src="https://github.com/user-attachments/assets/e3179be1-8416-4b8a-b417-743e1ecc67d6" alt="Download for macOS" /></a>
+Download the NetEase edition from [this repository's Releases page](../../releases/latest).
 
-Once downloaded, open the `.dmg` and move **Boring Notch** to your `/Applications` folder.
+The original official edition is available from
+[TheBoredTeam/boring.notch](https://github.com/TheBoredTeam/boring.notch/releases/latest).
+
+Once downloaded, unzip the archive and move `boringNotch.app` to your `/Applications` folder.
 
 > [!IMPORTANT]
 > We don't have an Apple Developer account (yet 👀), so macOS will warn you that Boring Notch is from an unidentified developer on first launch. This is expected behavior.
@@ -89,7 +98,8 @@ Then open the app normally.
 
 ### Option 2: Install via Homebrew
 
-You can also install using [Homebrew](https://brew.sh). The Homebrew installation automatically bypasses the macOS security warning described above.
+Homebrew currently installs the original official edition, **not this NetEase edition**.
+The Homebrew installation automatically bypasses the macOS security warning described above.
 
 ```bash
 brew install --cask TheBoredTeam/boring-notch/boring-notch

@@ -88,7 +88,7 @@ struct ControllerOptionView: View {
                 .animation(.spring(response: 0.3, dampingFraction: 0.6), value: isSelected)
 
             VStack(alignment: .leading, spacing: 4) {
-                Text(controller.rawValue)
+                Text(LocalizedStringKey(controller.rawValue))
                     .font(.headline)
                     .fontWeight(.semibold)
 
@@ -120,7 +120,7 @@ struct ControllerOptionView: View {
 
 
 extension MediaControllerType {
-    var description: String {
+    var description: LocalizedStringKey {
         switch self {
         case .nowPlaying:
             return "Works with most media apps, including browsers, to detect what's playing. Note: This may be removed in a future macOS version."
@@ -130,6 +130,8 @@ extension MediaControllerType {
             return "Connects directly to the Apple Music app."
         case .youtubeMusic:
             return "Requires a third-party client with API plugin enabled."
+        case .neteaseMusic:
+            return "Shows NetEase Cloud Music playback; controls need Accessibility access."
         }
     }
 }
